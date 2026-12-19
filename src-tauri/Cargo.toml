@@ -13,14 +13,14 @@ crate-type = ["lib", "cdylib", "staticlib"]
 tauri-build = { version = "2.8.1", features = [] }
 
 [dependencies]
-tauri = { version = "2.13.0", features = [] }
+tauri = { version = "2.13.1", features = [] }
 tauri-plugin-dialog = "2.9.0"
 tauri-plugin-fs = "2.8.0"
 tauri-plugin-shell = "2.6.0"
 tauri-plugin-process = "2.4.0"
 tauri-plugin-updater = "2.14.1"
 tauri-plugin-window-state = "2.5.1"
-serde = { version = "1.0.229", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
 sys-locale = "0.3.2"
 tauri-plugin-opener = "2.7.3"
